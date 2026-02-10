@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Gradbook.Tests/Gradbook.Tests.csproj" />
+  <Project Path="GradbookApp/GradbookApp.csproj" />
+</Solution>
